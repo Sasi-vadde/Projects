@@ -1,0 +1,3 @@
+The Current Repository consits the files related to the projects i have done in the Uni as part of the Curriculum and also some additional projects which i have done during my free time.
+if you have found any errors or feel something that can be done in more efficient way from my current projects feel free to write at vaddesasikanth@gmail.com
+Note: I am currently updating this repository....
